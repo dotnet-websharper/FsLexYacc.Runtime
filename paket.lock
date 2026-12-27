@@ -8,7 +8,7 @@ NUGET
     Expecto.FsCheck (9.0.4)
       Expecto (>= 9.0.4)
       FsCheck (>= 2.14.3)
-    FsCheck (3.6)
+    FsCheck (3.6.1)
       FSharp.Core (>= 5.0.2)
     FSharp.Core (11.0.102)
     FsLexYacc (13.0) - copy_local: true
@@ -46,14 +46,14 @@ NUGET
       FSharp.Core (>= 4.6.2) - restriction: || (== net10.0) (== net6.0) (&& (== netstandard2.0) (>= netcoreapp3.1))
       System.Collections.Immutable (>= 6.0) - restriction: || (== net10.0) (== net6.0) (&& (== netstandard2.0) (>= netcoreapp3.1))
   remote: https://nuget.pkg.github.com/dotnet-websharper/index.json
-    WebSharper (11.0.1.791-preview.3)
+    WebSharper (11.0.1.792-preview.4)
       FSharp.Core (>= 6.0)
       System.Reflection.Emit.Lightweight (>= 4.7)
-    WebSharper.FSharp (11.0.1.791-preview.3)
-      WebSharper (11.0.1.791-preview.3)
-    WebSharper.UI (11.0.1.791-preview.3)
+    WebSharper.FSharp (11.0.1.792-preview.4)
+      WebSharper (11.0.1.792-preview.4)
+    WebSharper.UI (11.0.1.792-preview.4)
       HtmlAgilityPack (>= 1.12.4)
-      WebSharper (>= 11.0.1.791-preview.3 < 11.0.2-preview)
+      WebSharper (>= 11.0.1.792-preview.4 < 11.0.2-preview)
 
 GROUP wsbuild
 
